@@ -1,0 +1,21 @@
+# Field banks: angles, proof and pitfalls by industry
+
+Use to find a fresh angle fast. Each line: **angles** · **proof types** · **watch-outs**.
+
+- **Education / EdTech / study tips** · angles: the one skipped step, myths about intelligence, teacher vs student POV, day-in-the-life, exam hacks, "what top students do differently" · proof: grades before/after, student voices, classroom footage, past-question demos · watch-outs: don't shame learners or teachers; age-appropriate language.
+- **NGO / impact / social enterprise** · angles: one person's turning point, "what ₵X actually buys", behind the scenes of a programme, myth vs reality of aid, the volunteer's view, community-led solutions · proof: named (consented) participants, outcomes data, before/after places, partner quotes · watch-outs: dignity, no saviour narratives, local people as heroes, protect minors.
+- **Health / wellness / fitness** · angles: the small habit, myth-busting, symptom you shouldn't ignore, 7-day challenge, doctor reacts · proof: expert on camera, cited guidelines [VERIFY], transformations with honesty · watch-outs: no medical claims without evidence; "talk to a professional" where appropriate.
+- **Personal finance / fintech** · angles: money leaks, salary breakdown, ₵X challenge, mistakes at 20s/30s, explain a concept with food · proof: real numbers, screenshots, calculators · watch-outs: no guaranteed returns, no personalised investment advice, flag risk.
+- **Tech / SaaS / AI tools** · angles: "I replaced X hours with Y", workflow before/after, hidden feature, 3 prompts that..., tool comparison · proof: screen recordings, time saved, outputs · watch-outs: accuracy of features, don't overpromise.
+- **Creators / marketing / personal brand** · angles: lessons from failure, behind-the-scenes, the framework, contrarian take on a popular tactic, results breakdown · proof: analytics screenshots, client wins · watch-outs: vanity metrics without context.
+- **Beauty / fashion** · angles: get ready with me, dupes, mistakes, shade/skin-type specific, styling one item 5 ways · proof: before/after in same light, close-ups · watch-outs: inclusive skin tones and bodies; disclose sponsorships.
+- **Food / restaurants** · angles: recipe in 60s, secret ingredient, street-food tour, cost breakdown, grandma's version vs mine · proof: sizzle, cross-sections, reactions · watch-outs: hygiene, allergen notes.
+- **Real estate / construction** · angles: house tour with price reveal, red flags when buying land, cost to build in [city], before/after renovation · proof: walkthroughs, documents (blurred), numbers · watch-outs: legal accuracy, no misleading prices.
+- **Agriculture** · angles: yield before/after, pest fix, farmer's day, cost of a mistake, tech on the farm · proof: field footage, harvest numbers, farmer voices · watch-outs: local languages, seasonal accuracy.
+- **Faith / community** · angles: testimony story, a verse in daily life, community service moment, event invite · proof: people's stories · watch-outs: respect across beliefs.
+- **Government / public service / health campaigns** · angles: the one action, myth vs fact, trusted local messenger, "what happens when you call" · proof: official sources · watch-outs: plain language, accessibility (captions, sign language, local language).
+- **E-commerce / retail / FMCG** · angles: unboxing, problem-solution demo, comparison, UGC review, "things I wish I bought sooner" · proof: demos, reviews (real), returns policy · watch-outs: honest claims, platform ad rules.
+- **Entertainment / film / music** · angles: teaser with a question, character intro, behind the scenes, fan theory bait, cliffhanger · proof: spectacle, performance · watch-outs: spoilers, rights for music/clips.
+- **B2B / corporate / recruitment** · angles: customer as hero, a day in the role, the problem in money terms, culture through one person · proof: case-study numbers, client logos (with permission) · watch-outs: jargon - translate to outcomes.
+- **Travel / tourism / hospitality** · angles: hidden gem, cost of a weekend, mistakes tourists make, POV arrival · proof: stunning visuals, prices · watch-outs: respectful portrayal of locals.
+- **Sports / gaming** · angles: the moment that changed the match, training secret, tier list, challenge · proof: clips, stats · watch-outs: footage rights.
