@@ -88,6 +88,12 @@ Test first: [which + why, one phrase]
 **[CLOSING]** ...
 **[CTA]** ...
 
+## 🥱 Bored viewer log
+| Time | Where you'd scroll, and why | Fix (cut / earlier payoff / interrupt / specific) |
+|---|---|---|
+| [0:16] | [telling what the picture already shows] | [cut the line; montage carries it] |
+Words: [first draft] → [final] (target [range]) · Longest gap without an interrupt: [x s]
+
 ## 🔎 Fact check
 | # | Claim (exact wording) | Where | Verdict | Source (publisher, date, link) | Safer wording |
 |---|---|---|---|---|---|

@@ -114,6 +114,13 @@ Test first: #1 vs #2 - mystery against belief-breaker is the clearest A/B.
 **[CLOSING]** This month, Abena didn't disappear. She sat in her seat.
 **[CTA]** Comment SEAT for the story of the girl your ₵50 keeps in class.
 
+## 🥱 Bored viewer log
+| Time | Where you'd scroll, and why | Fix |
+|---|---|---|
+| 0:10 | Generic line ("The truth is costing Ghana thousands of girls") after a strong personal hook | Kept short, put a moving visual under it (girl walking away from school), flagged [VERIFY scale] |
+| 0:24 | Draft explained what a girls' club is | Cut the explanation; Body 3 shows it in one line |
+Words: ~185 first draft → ~155 final (target 135-150 + visual-only beats) · Longest gap without an interrupt: 7 s
+
 ## 🔎 Fact check
 | # | Claim (exact wording) | Where | Verdict | Source | Safer wording |
 |---|---|---|---|---|---|

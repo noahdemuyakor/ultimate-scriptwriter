@@ -31,7 +31,10 @@ Verdicts:
 - **CONFIRMED**: matches a reliable source as written.
 - **NEEDS REWORDING**: true in spirit, but too strong, out of date or missing context.
 - **WRONG**: the source says otherwise. Fix it or cut it.
+- **CONFIRMED (first-hand)**: matches the creator's own records.
 - **CAN'T VERIFY**: no reliable source found. Cut it, soften it, or flag it to the user. Never ship it in the hook.
+
+**First-hand claims** (the creator's own story, results or process: "I made this in PixVerse", "my first try was 8 clips", "we reached 2,000 donors"): verify against the creator's own records, not the web. Use the session's files, edit logs, dashboards or screenshots, or ask the user once. Source = "first-hand: [which record]". If no record exists, mark it `CREATOR TO CONFIRM` and list it for the user before publishing. Results and numbers in first-hand claims still need proof the creator can show if challenged.
 
 Source rules:
 - Anything in the **hook or on-screen text needs two independent sources**.

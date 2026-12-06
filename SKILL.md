@@ -101,9 +101,9 @@ Block-writing rules (non-negotiable):
 ### Step 5 - Quality pass (run before showing the script)
 Run three passes, in this order:
 
-**5a. Bored Viewer pass** - read it as a distracted viewer, mark every ⛔ spot where you'd scroll, and fix each one (cut, move the payoff earlier, add an interrupt, make it specific). See `references/lockin-rehooks.md`.
+**5a. Bored Viewer pass** - read it as a distracted viewer, mark every ⛔ spot where you'd scroll, and fix each one (cut, move the payoff earlier, add an interrupt, make it specific). Keep a short log of each ⛔ and its fix for the delivery. See `references/lockin-rehooks.md`.
 
-**5b. Fact check** - the 3-pass method in `references/fact-check.md` (extract every claim, verify with sources and web search, then the skeptic pass). Anything in the hook or on-screen text needs two sources. Deliver the claims table.
+**5b. Fact check** - the 3-pass method in `references/fact-check.md` (extract every claim, verify with sources and web search, then the skeptic pass). Check the creator's own claims about their work against their records, not the web. Anything in the hook or on-screen text needs two sources. Deliver the claims table.
 
 **5c. Checklist** - score each item; fix anything that fails:
 - [ ] Hook passes the **mute test** (visual + text alone make sense) and the **"so what?" test**.
@@ -130,7 +130,7 @@ Use `templates/script-template.md` exactly. A finished worked example is in `exa
 3. **Hook bank** - the chosen hook + 3 ranked alternates of different styles as full triple hooks, plus 6 more one-liners, and which to test first.
 4. **The script** - each block with its colour tag, timecode, and four lanes: 🎙 VO/Dialogue, 📝 On-screen text, 🎬 Visual/Shot, 🔊 Sound/Music/SFX. For dramas/short films use screenplay style inside the blocks (see `references/formats.md`). If the user prefers it, or for a quick edit plan, use the compact 3-column table instead (Time | Voiceover | On-screen text & visuals); it doubles as the editor's cut list.
 5. **Teleprompter / clean read** - spoken words only, block labels kept, for recording or TTS.
-6. **🔎 Fact check** - the claims table with verdicts, sources and any rewrites (or "No factual claims").
+6. **🥱 Bored viewer log + 🔎 Fact check** - each scroll-away spot and its fix, first-draft vs final word count; then the claims table with verdicts, sources and any rewrites (or "No factual claims").
 7. **Production notes** - B-roll list or shot list, props/locations, caption style, music mood, thumbnail/cover text, caption + hashtags (for social), the lead-magnet outline, and what this video tests.
 8. **Alternatives** - the 2 other angles in one line each, and one line on what to change for a 15s cut or a longer version.
 
